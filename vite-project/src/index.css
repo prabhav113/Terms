@@ -1,0 +1,19 @@
+
+/* --- Global Reset & Base Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* Optional: center or constrain root layout */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
